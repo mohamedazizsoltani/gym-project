@@ -1,0 +1,22 @@
+<h3>Users List</h3>
+<button (click)="addUser()">Add User</button>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let user of users; let i = index">
+      <td>{{user.name}}</td>
+      <td>{{user.email}}</td>
+      <td>
+        <button (click)="editUser(i)">Modifier</button>
+        <button (click)="deleteUser(i)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,97 @@
+/* Container général */
+.chat-box {
+  width: 600px;
+  margin: 90px auto 30px auto;  /* 👈 yahbet louta */
+  background: #1e1e1e;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  height: 600px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  overflow: hidden;
+}
+
+/* Header */
+.chat-header {
+  background: #111;
+  color: white;
+  padding: 15px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+.chat-header button {
+  background: red;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Messages zone */
+.chat-messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Message coach */
+.coach-message {
+  background: #333;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  max-width: 70%;
+  align-self: flex-start;
+}
+
+/* Message user */
+.user-message {
+  background: #e50914;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  max-width: 70%;
+  align-self: flex-end;
+}
+
+/* Input zone */
+.chat-input {
+  display: flex;
+  padding: 10px;
+  background: #111;
+  border-top: 1px solid #333;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+}
+
+.chat-input button {
+  margin-left: 10px;
+  padding: 10px 20px;
+  background: #e50914;
+  border: none;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+/* Page full background */
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: black;
+  padding: 20px 0;
+}

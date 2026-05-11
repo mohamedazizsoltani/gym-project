@@ -1,0 +1,22 @@
+<h3>Products List</h3>
+<button (click)="addProduct()">Add Product</button>
+
+<table>
+  <thead>
+    <tr>
+      <th>Product</th>
+      <th>Price (DT)</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let product of products; let i=index">
+      <td>{{product.name}}</td>
+      <td>{{product.price}}</td>
+      <td>
+        <button (click)="editProduct(i)">Modifier</button>
+        <button (click)="deleteProduct(i)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

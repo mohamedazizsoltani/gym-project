@@ -1,0 +1,81 @@
+/* FULL PAGE BLACK */
+.login-page {
+  min-height: 100vh;
+  background: #000;
+}
+
+/* HEADER */
+.slider-area2 {
+  background: linear-gradient(to right, #000, #111);
+  padding: 60px 0;
+}
+
+.slider-height2 h2 {
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  margin-top: -100px;
+}
+
+/* BOX */
+.login-box {
+  width: 100%;
+  max-width: 500px;
+  background: #111;
+  padding: 50px;
+  border-radius: 15px;
+  margin-top: -300px;
+}
+
+/* INPUT */
+.dark-input {
+  width: 100%;
+  background: #1a1a1a;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+
+  padding: 16px 18px;
+  height: 55px;
+
+  border-radius: 12px;
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+.dark-input:focus {
+  border-color: red;
+  outline: none;
+}
+
+/* BUTTON */
+.btn-red {
+  width: 100%;
+  background: red;
+  color: white;
+  border: none;
+
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-red:hover {
+  background: #cc0000;
+}
+
+/* MESSAGE */
+.login-message {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.success {
+  color: #00ff88 !important;
+}
+
+.error {
+  color: #ff4444 !important;
+}

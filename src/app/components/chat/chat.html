@@ -1,0 +1,20 @@
+<div class="chat-box" *ngIf="activeCoach">
+
+  <div class="chat-header">
+    Chat with {{activeCoach.name}}
+    <button (click)="closeChat()">X</button>
+  </div>
+
+  <div class="chat-messages">
+    <div *ngFor="let msg of messages"
+         [ngClass]="msg.sender === 'You' ? 'user-message' : 'coach-message'">
+      {{msg.text}}
+    </div>
+  </div>
+
+  <div class="chat-input">
+    <input [(ngModel)]="userMessage" placeholder="Type your message...">
+    <button (click)="sendMessage()">Send</button>
+  </div>
+
+</div>

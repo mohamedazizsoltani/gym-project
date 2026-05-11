@@ -1,0 +1,43 @@
+/* تنسيق الرابط */
+.teams-link{
+color:white;
+text-decoration:none;
+cursor:pointer;
+padding:5px 10px;
+font-size:16px;
+}
+
+/* القائمة مخفية افتراضياً */
+.teams-menu{
+display:none;
+position:absolute;
+background:black;
+list-style:none;
+padding:5px 0;
+margin:0;
+border-radius:5px;
+}
+
+/* كل عنصر في القائمة */
+.teams-menu li a{
+display:block;
+padding:5px 15px;
+color:white;
+text-decoration:none;
+font-size:14px;
+}
+
+.teams-menu li a:hover{
+background:#ff2e2e;
+}
+
+/* لما توقف على li تظهر القائمة */
+.teams-dropdown:hover .teams-menu{
+display:block;
+}
+#navigation {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px; /* مسافة بين العناصر */
+  padding-right: 100px; /* نقصها ولا زيدها حسب تحب */
+}

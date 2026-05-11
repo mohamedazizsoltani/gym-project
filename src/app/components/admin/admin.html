@@ -1,0 +1,53 @@
+<!-- Header -->
+<div class="slider-area2">
+  <div class="d-flex align-items-center">
+    <div class="container">
+      <div class="row">
+        <div class="col-xl-12">
+          <div class="hero-cap hero-cap2 text-center">
+            <h2>Admin Dashboard</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Admin Dashboard -->
+<div class="admin-container">
+
+  <!-- Tabs -->
+  <ul class="nav nav-tabs mt-3">
+
+    <li class="nav-item">
+      <a class="nav-link" [class.active]="tab=='users'" (click)="changeTab('users')">Users</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" [class.active]="tab=='coaches'" (click)="changeTab('coaches')">Coaches</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" [class.active]="tab=='products'" (click)="changeTab('products')">Products</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" [class.active]="tab=='pricing'" (click)="changeTab('pricing')">Pricing</a>
+    </li>
+
+  </ul>
+
+  <!-- Content -->
+  <div class="mt-4">
+
+    <app-users *ngIf="tab=='users'"></app-users>
+
+    <app-coaches *ngIf="tab=='coaches'"></app-coaches>
+
+    <app-products *ngIf="tab=='products'"></app-products>
+
+    <app-pricing-ad *ngIf="tab=='pricing'"></app-pricing-ad>
+
+  </div>
+
+</div>

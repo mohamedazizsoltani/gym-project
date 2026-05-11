@@ -1,0 +1,22 @@
+<h3>Coaches List</h3>
+<button (click)="addCoach()">Add Coach</button>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Speciality</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let coach of coaches; let i=index">
+      <td>{{coach.name}}</td>
+      <td>{{coach.speciality}}</td>
+      <td>
+        <button (click)="editCoach(i)">Modifier</button>
+        <button (click)="deleteCoach(i)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

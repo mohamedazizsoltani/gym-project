@@ -1,0 +1,32 @@
+<div class="pricing-container">
+
+  <h3 class="pricing-title">Manage Pricing</h3>
+
+  <!-- Form Add Pricing -->
+  <div class="pricing-form">
+    <input type="text" placeholder="Plan name" [(ngModel)]="planName">
+    <input type="number" placeholder="Price" [(ngModel)]="planPrice">
+    <button (click)="addPricing()">Add</button>
+  </div>
+
+  <!-- Pricing Table -->
+  <table class="pricing-table">
+    <tr>
+      <th>ID</th>
+      <th>Plan</th>
+      <th>Price</th>
+      <th>Actions</th>
+    </tr>
+
+    <tr *ngFor="let plan of pricingList; let i = index">
+      <td>{{i+1}}</td>
+      <td>{{plan.name}}</td>
+      <td>{{plan.price}}</td>
+      <td>
+        <button class="edit" (click)="editPricing(i)">Edit</button>
+        <button class="delete" (click)="deletePricing(i)">Delete</button>
+      </td>
+    </tr>
+  </table>
+
+</div>

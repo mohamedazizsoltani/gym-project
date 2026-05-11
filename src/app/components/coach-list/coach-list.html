@@ -1,0 +1,20 @@
+<div class="page">
+  <h2>Available Coaches</h2>
+
+  <div class="coaches-container">
+    <div class="coach-card" *ngFor="let coach of filteredCoaches">
+
+      <img [src]="coach.image" alt="coach">
+
+      <h3>{{coach.name}}</h3>
+
+      <p><strong>Working Hours:</strong> {{coach.hours}}</p>
+      <p><strong>Certificates:</strong> {{coach.certificates}}</p>
+
+      <a [routerLink]="['/chat']" [queryParams]="{ coach: coach.name }">
+        Chat Now
+      </a>
+
+    </div>
+  </div>
+</div>

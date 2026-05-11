@@ -1,0 +1,141 @@
+/* ========================= */
+/* PRICING-AD CONTAINER */
+/* ========================= */
+
+.pricing-container{
+  background:#111;        /* خلفية داكنة */
+  padding:30px;           /* padding داخلي */
+  border-radius:12px;     /* زوايا مدورة */
+  margin-top:20px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.6);
+}
+
+/* Title */
+.pricing-title{
+  font-size:26px;
+  font-weight:600;
+  color:#ff0000;           /* عنوان أحمر */
+  margin-bottom:25px;
+  text-align:center;
+}
+
+/* FORM INPUTS */
+.pricing-form{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-bottom:25px;
+  justify-content:center;
+}
+
+.pricing-form input{
+  background:#222;        /* خلفية input داكنة */
+  border:none;
+  color:white;            /* نص أبيض */
+  padding:12px 18px;
+  border-radius:8px;
+  outline:none;
+  font-size:16px;
+}
+
+.pricing-form input::placeholder{
+  color:#aaa;
+}
+
+/* ADD BUTTON */
+.pricing-form button{
+  background:#ff0000;
+  color:white;
+  padding:12px 20px;
+  border-radius:8px;
+  font-weight:600;
+  font-size:16px;
+  border:none;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.pricing-form button:hover{
+  background:#cc0000;
+  transform:scale(1.05);
+}
+
+/* ========================= */
+/* PRICING TABLE */
+/* ========================= */
+
+.pricing-table{
+  width:100%;
+  background:#151515;
+  border-radius:12px;
+  overflow:hidden;
+  font-size:16px;
+  color:white;           /* النص أبيض */
+  margin-top:20px;
+}
+
+.pricing-table th{
+  background:#ff0000;    /* Header أحمر */
+  color:white;           /* نص أبيض */
+  padding:16px;
+  font-weight:600;
+  text-align:center;
+}
+
+.pricing-table td{
+  padding:16px;
+  border-bottom:1px solid #2a2a2a;
+  color:white;           /* نص أبيض */
+  text-align:center;
+}
+
+.pricing-table tr:hover{
+  background:#1f1f1f;    /* hover row */
+}
+
+/* BUTTONS داخل table */
+button.edit{
+  background:#ff9900;
+  color:#000;
+  padding:6px 14px;
+  font-size:14px;
+}
+
+button.edit:hover{
+  background:#e68900;
+}
+
+button.delete{
+  background:#ff0000;
+  color:white;
+  padding:6px 14px;
+  font-size:14px;
+}
+
+button.delete:hover{
+  background:#b30000;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+@media(max-width:768px){
+
+  .pricing-container{
+    padding:20px;
+  }
+
+  .pricing-form{
+    flex-direction:column;
+    gap:12px;
+  }
+
+  .pricing-form input, .pricing-form button{
+    width:100%;
+    text-align:center;
+  }
+
+  .pricing-table th, .pricing-table td{
+    font-size:14px;
+    padding:12px;
+  }
+}
